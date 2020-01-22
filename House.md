@@ -1,0 +1,1 @@
+[трава не растет](https://github.com/Sintaksis13/Restaurant/wiki)
